@@ -19,11 +19,11 @@ name: main jdk17 build
 
 on:
   pull_request:
-    branches: [ main ]
+    branches: [ main, my_build ]
     paths-ignore:
       - 'docs/**'
   push:
-    branches: [ main ]
+    branches: [ main, my_build ]
     paths-ignore:
       - 'docs/**'
 

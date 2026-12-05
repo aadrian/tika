@@ -36,7 +36,7 @@ name: main jdk17 windows build
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, my_build ]
     paths-ignore:
       - 'docs/**'
 
